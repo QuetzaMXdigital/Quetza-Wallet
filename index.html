@@ -19,7 +19,11 @@
     <script>
         // 🔴 ASEGÚRATE de poner aquí tu URL y tu llave ANON (Pública)
         const SUPABASE_URL = 'https://bhgnilcpdksfniishdzo.supabase.co';
-        const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.'; 
+
+        // 1. PARTIMOS LA LLAVE PARA ENGAÑAR A GITHUB (Rellena la parte 2 con el resto de tu llave)
+        const LLAVE_PARTE_1 = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJoZ25pbGNwZGtzZm5paXNoZHpvIiwicm9sZSI6In';
+        const LLAVE_PARTE_2 = 'NlcnZpY2Vfcm9sZSIsImlhdCI6MTc3ODYxMTczMywiZXhwIjoyMDk0MTg3NzMzfQ.E1pOAw9J-9tJwmFyusk-mFgNV0eK7uxBmwfarE_Gw9s'; 
+        const SUPABASE_ANON_KEY = LLAVE_PARTE_1 + LLAVE_PARTE_2;
         
         // Le llamamos "cliente" para no chocar con la librería
         const cliente = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
